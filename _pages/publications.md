@@ -17,6 +17,37 @@ years: [2024, 2025, 2026]
 </style>
 
 <div class="jumbotron">
+<h3>Thesis</h3>
+
+<ol class="bibliography">
+<li>
+
+<div class="text-justify">
+<strong>Fayolle, Iliana.</strong> (2026).
+<i>Side Channels in Web Environments: From Microarchitectural Attacks to Developer-Centric Countermeasures.</i>
+Thesis, Université de Lille, October 2026.
+</div>
+
+<br>
+
+<a href="{{ '/papers/phd_thesis.pdf' | relative_url }}" target="_blank">
+    <button class="btn btn-success btn-sm">PDF</button>
+</a>
+
+<a href="https://github.com/Naeele/Manuscript_Artifacts"
+   target="_blank" rel="noopener">
+<button class="btn btn-info btn-sm">ARTIFACTS</button>
+</a>
+
+<a href="https://slides.com/ilianafayolle/phd-thesis-defense/fullscreen"
+   target="_blank" rel="noopener">
+    <button class="btn btn-primary btn-sm">SLIDES</button>
+</a>
+
+</li>
+</ol>
+
+<br>
 
 <h3>Refereed conference proceedings</h3>
 
