@@ -23,12 +23,10 @@ years: [2024, 2025, 2026]
 <li>
 
 <div class="text-justify">
-<strong>Fayolle, Iliana.</strong> (2026).
+<strong>Fayolle, Iliana.</strong>
 <i>Side Channels in Web Environments: From Microarchitectural Attacks to Developer-Centric Countermeasures.</i>
 Thesis, Université de Lille, October 2026.
 </div>
-
-<br>
 
 <a href="{{ '/papers/phd_thesis.pdf' | relative_url }}" target="_blank">
     <button class="btn btn-success btn-sm">PDF</button>
